@@ -1,0 +1,17 @@
+@media print {
+  .sidebar,
+  footer {
+    display: none !important;
+  }
+
+  body,
+  #quartz-root {
+    background: white;
+    color: black;
+  }
+
+  article a {
+    color: inherit;
+    text-decoration: underline;
+  }
+}
