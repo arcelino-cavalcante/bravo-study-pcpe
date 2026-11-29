@@ -5,6 +5,8 @@ comments: true
 disciplina: Direito Constitucional
 assunto: Teoria da Constituição e Cláusulas Pétreas
 tipo: erros
+aliases:
+  - caderno-de-erros/direito-constitucional
 fonte: "Questões Cebraspe / Concursos Policiais"
 tags:
   - caderno-de-erros

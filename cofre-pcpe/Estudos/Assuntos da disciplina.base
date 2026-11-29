@@ -1,0 +1,19 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.folder == this.file.folder'
+    - 'file.name != this.file.name'
+properties:
+  file.name:
+    displayName: Nota
+  note.assunto:
+    displayName: Assunto
+views:
+  - type: table
+    name: Notas de assuntos
+    order:
+      - file.name
+      - assunto
+    sort:
+      - property: file.name
+        direction: ASC

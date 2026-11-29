@@ -10,18 +10,23 @@ O **Caderno de Erros** é uma das ferramentas de maior impacto para aprovação 
 
 ---
 
-## Cadernos de Erros por Disciplina
+## Por disciplina
 
-- ⚖️ [[Caderno de Erros/Direito Constitucional|Direito Constitucional (Erros comentados)]]
-- 🏛️ [[Caderno de Erros/Direito Administrativo|Direito Administrativo (Erros comentados)]]
-
-*(Para criar o caderno de uma nova matéria no Obsidian, use o modelo `Caderno de erros` ou insira o bloco `Questão errada`).*
-
----
+- [[Legislação Estadual/Caderno de erros/Registro|Legislação Estadual]]
+- [[Direito Constitucional/Caderno de erros/Registro|Direito Constitucional]]
+- [[Direito Administrativo/Caderno de erros/Registro|Direito Administrativo]]
+- [[Direito Penal/Caderno de erros/Registro|Direito Penal]]
+- [[Direito Processual Penal/Caderno de erros/Registro|Direito Processual Penal]]
+- [[Língua Portuguesa/Caderno de erros/Registro|Língua Portuguesa]]
+- [[Informática/Caderno de erros/Registro|Informática]]
+- [[Raciocínio Lógico/Caderno de erros/Registro|Raciocínio Lógico]]
+- [[Contabilidade Geral/Caderno de erros/Registro|Contabilidade Geral]]
+- [[Estatística/Caderno de erros/Registro|Estatística]]
+- [[Atualidades/Caderno de erros/Registro|Atualidades]]
 
 ## Como Adicionar uma Nova Questão Errada
 
-1. No Obsidian, abra o caderno da matéria desejada em `Estudos/Caderno de Erros/`.
+1. No Obsidian, abra o caderno da matéria desejada na subpasta **Caderno de erros** da própria matéria.
 2. Insira o bloco de modelo **Questão errada** (ou copie a estrutura):
    * **Enunciado** da questão.
    * **Alternativa que você marcou** (identificando o distrator).

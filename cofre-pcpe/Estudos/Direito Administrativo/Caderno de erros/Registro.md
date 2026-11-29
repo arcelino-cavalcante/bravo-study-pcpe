@@ -5,6 +5,8 @@ comments: true
 disciplina: Direito Administrativo
 assunto: Atos Administrativos e Poderes
 tipo: erros
+aliases:
+  - caderno-de-erros/direito-administrativo
 fonte: "Questões Cebraspe / Concursos Policiais"
 tags:
   - caderno-de-erros
