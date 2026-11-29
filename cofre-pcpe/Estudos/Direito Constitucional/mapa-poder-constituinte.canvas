@@ -1,117 +1,121 @@
 {
-	"nodes": [
-		{
-			"id": "resumo",
-			"type": "file",
-			"file": "Direito Constitucional/poder-constituinte.md",
-			"x": 0,
-			"y": 60,
-			"width": 380,
-			"height": 380
-		},
-		{
-			"id": "originario",
-			"type": "text",
-			"text": "## Poder Constituinte Originário\n\n• **Natureza:** Político (pré-jurídico)\n• **Titular:** Povo (exercido por representantes)\n• **Características:**\n  - **Inicial:** rompe com o ordenamento prévio\n  - **Autônomo:** estrutura o novo Estado\n  - **Incondicionado:** sem rito predefinido\n  - **Ilimitado juridicamente:** não guarda limites no direito positivo\n  - **Permanente:** não se esgota no ato",
-			"x": 480,
-			"y": -280,
-			"width": 380,
-			"height": 260,
-			"color": "4"
-		},
-		{
-			"id": "reformador",
-			"type": "text",
-			"text": "## Derivado Reformador (Art. 60, CF/88)\n\n• Altera o texto formal via **Emenda Constitucional (PEC)**\n• **Quórum:** 3/5 dos votos em 2 turnos em cada Casa\n• **Promulgação:** Mesas da Câmara e do Senado (não há sanção/veto presidencial)",
-			"x": 480,
-			"y": 40,
-			"width": 380,
-			"height": 180,
-			"color": "5"
-		},
-		{
-			"id": "limites_art60",
-			"type": "text",
-			"text": "## Limites à Reforma Constitucional\n\n• **Materiais (Cláusulas Pétreas - § 4º):**\n  1. Federação\n  2. Voto direto, secreto, universal e periódico\n  3. Separação dos Poderes\n  4. Direitos e garantias individuais\n• **Circunstanciais (§ 1º):** Intervenção federal, estado de defesa e sítio\n• **Formais (§§ 2º e 3º):** Iniciativa restrita e quórum qualificado",
-			"x": 920,
-			"y": 40,
-			"width": 380,
-			"height": 240,
-			"color": "1"
-		},
-		{
-			"id": "revisor",
-			"type": "text",
-			"text": "## Derivado Revisor (Art. 3º ADCT)\n\n• **Vocação extraordinária e temporária**\n• Realizada 5 anos após a promulgação (1993)\n• **Quórum:** Maioria absoluta do Congresso Nacional\n• **Rito:** Sessão unicameral (resultou em 6 ECRs)",
-			"x": 480,
-			"y": 280,
-			"width": 380,
-			"height": 170,
-			"color": "5"
-		},
-		{
-			"id": "decorrente",
-			"type": "text",
-			"text": "## Derivado Decorrente (Art. 25, CF/88)\n\n• Prerrogativa dos **Estados-membros** de se auto-organizar\n• Elaboração das próprias **Constituições Estaduais**\n• Subordinação estrita aos princípios constitucionais sensíveis, estabelecidos e extensíveis\n• *Atenção:* Municípios elaboram Lei Orgânica",
-			"x": 480,
-			"y": 510,
-			"width": 380,
-			"height": 190,
-			"color": "5"
-		},
-		{
-			"id": "difuso",
-			"type": "text",
-			"text": "## Difuso (Mutação Constitucional)\n\n• Processo **informal** de alteração do sentido da norma\n• Muda a interpretação e alcance prático sem mudar a letra da lei\n• Fruto da evolução dos costumes e da jurisprudência do STF",
-			"x": 480,
-			"y": 750,
-			"width": 380,
-			"height": 160,
-			"color": "6"
-		}
-	],
-	"edges": [
-		{
-			"id": "e-originario",
-			"fromNode": "resumo",
-			"fromSide": "right",
-			"toNode": "originario",
-			"toSide": "left"
-		},
-		{
-			"id": "e-reformador",
-			"fromNode": "resumo",
-			"fromSide": "right",
-			"toNode": "reformador",
-			"toSide": "left"
-		},
-		{
-			"id": "e-limites",
-			"fromNode": "reformador",
-			"fromSide": "right",
-			"toNode": "limites_art60",
-			"toSide": "left"
-		},
-		{
-			"id": "e-revisor",
-			"fromNode": "resumo",
-			"fromSide": "right",
-			"toNode": "revisor",
-			"toSide": "left"
-		},
-		{
-			"id": "e-decorrente",
-			"fromNode": "resumo",
-			"fromSide": "right",
-			"toNode": "decorrente",
-			"toSide": "left"
-		},
-		{
-			"id": "e-difuso",
-			"fromNode": "resumo",
-			"fromSide": "right",
-			"toNode": "difuso",
-			"toSide": "left"
-		}
-	]
+  "nodes": [
+    {
+      "id": "resumo",
+      "type": "file",
+      "file": "Direito Constitucional/poder-constituinte.md",
+      "x": 0,
+      "y": 60,
+      "width": 380,
+      "height": 380
+    },
+    {
+      "id": "originario",
+      "type": "text",
+      "text": "## Poder Constituinte Originário\n\n• **Natureza:** Político (pré-jurídico)\n• **Titular:** Povo (exercido por representantes)\n• **Características:**\n  - **Inicial:** rompe com o ordenamento prévio\n  - **Autônomo:** estrutura o novo Estado\n  - **Incondicionado:** sem rito predefinido\n  - **Ilimitado juridicamente:** não guarda limites no direito positivo\n  - **Permanente:** não se esgota no ato",
+      "x": 480,
+      "y": -280,
+      "width": 380,
+      "height": 260,
+      "color": "4"
+    },
+    {
+      "id": "reformador",
+      "type": "text",
+      "text": "## Derivado Reformador (Art. 60, CF/88)\n\n• Altera o texto formal via **Emenda Constitucional (PEC)**\n• **Quórum:** 3/5 dos votos em 2 turnos em cada Casa\n• **Promulgação:** Mesas da Câmara e do Senado (não há sanção/veto presidencial)",
+      "x": 480,
+      "y": 40,
+      "width": 380,
+      "height": 180,
+      "color": "5"
+    },
+    {
+      "id": "limites_art60",
+      "type": "text",
+      "text": "## Limites à Reforma Constitucional\n\n• **Materiais (Cláusulas Pétreas - § 4º):**\n  1. Federação\n  2. Voto direto, secreto, universal e periódico\n  3. Separação dos Poderes\n  4. Direitos e garantias individuais\n• **Circunstanciais (§ 1º):** Intervenção federal, estado de defesa e sítio\n• **Formais (§§ 2º e 3º):** Iniciativa restrita e quórum qualificado",
+      "x": 920,
+      "y": 40,
+      "width": 380,
+      "height": 240,
+      "color": "1"
+    },
+    {
+      "id": "revisor",
+      "type": "text",
+      "text": "## Derivado Revisor (Art. 3º ADCT)\n\n• **Vocação extraordinária e temporária**\n• Realizada 5 anos após a promulgação (1993)\n• **Quórum:** Maioria absoluta do Congresso Nacional\n• **Rito:** Sessão unicameral (resultou em 6 ECRs)",
+      "x": 480,
+      "y": 280,
+      "width": 380,
+      "height": 170,
+      "color": "5"
+    },
+    {
+      "id": "decorrente",
+      "type": "text",
+      "text": "## Derivado Decorrente (Art. 25, CF/88)\n\n• Prerrogativa dos **Estados-membros** de se auto-organizar\n• Elaboração das próprias **Constituições Estaduais**\n• Subordinação estrita aos princípios constitucionais sensíveis, estabelecidos e extensíveis\n• *Atenção:* Municípios elaboram Lei Orgânica",
+      "x": 480,
+      "y": 510,
+      "width": 380,
+      "height": 190,
+      "color": "5"
+    },
+    {
+      "id": "difuso",
+      "type": "text",
+      "text": "## Difuso (Mutação Constitucional)\n\n• Processo **informal** de alteração do sentido da norma\n• Muda a interpretação e alcance prático sem mudar a letra da lei\n• Fruto da evolução dos costumes e da jurisprudência do STF",
+      "x": 480,
+      "y": 750,
+      "width": 380,
+      "height": 160,
+      "color": "6"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-originario",
+      "fromNode": "resumo",
+      "fromSide": "right",
+      "toNode": "originario",
+      "toSide": "left"
+    },
+    {
+      "id": "e-reformador",
+      "fromNode": "resumo",
+      "fromSide": "right",
+      "toNode": "reformador",
+      "toSide": "left"
+    },
+    {
+      "id": "e-limites",
+      "fromNode": "reformador",
+      "fromSide": "right",
+      "toNode": "limites_art60",
+      "toSide": "left"
+    },
+    {
+      "id": "e-revisor",
+      "fromNode": "resumo",
+      "fromSide": "right",
+      "toNode": "revisor",
+      "toSide": "left"
+    },
+    {
+      "id": "e-decorrente",
+      "fromNode": "resumo",
+      "fromSide": "right",
+      "toNode": "decorrente",
+      "toSide": "left"
+    },
+    {
+      "id": "e-difuso",
+      "fromNode": "resumo",
+      "fromSide": "right",
+      "toNode": "difuso",
+      "toSide": "left"
+    }
+  ],
+  "metadata": {
+    "version": "1.0-1.0",
+    "frontmatter": {}
+  }
 }
