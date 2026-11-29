@@ -15,7 +15,7 @@ tags:
 # Caderno de Erros · Direito Administrativo
 
 ---
-
+**********
 ### ❌ Atos Administrativos - Anulação vs Revogação pelo Judiciário (Cebraspe / PC)
 
 - **Enunciado:** *"O Poder Judiciário pode revogar ato discricionário praticado pelo Poder Executivo quando constatar que a decisão administrativa foi inoportuna ou inconveniente para o interesse público."*
