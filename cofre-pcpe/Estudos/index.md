@@ -8,6 +8,10 @@ Biblioteca colaborativa para o cargo de Agente de Polícia Civil de Pernambuco.
 
 [Edital consolidado do Cebraspe](https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/519CF9F3EE34C628187EC74117A647546F1BAC48B20D818048E5D3DC90DF3515.html)
 
+Para experimentar a revisão ativa, abra [[Direito Constitucional/poder-constituinte#Revisão ativa|as perguntas de Poder Constituinte]].
+
+Em cada resumo, use a seção de comentários para compartilhar dúvidas e correções.
+
 ## Noções de Direito
 
 - [[Legislação Estadual/index|Legislação Estadual]]
