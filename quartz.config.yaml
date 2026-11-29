@@ -222,6 +222,10 @@ plugins:
     options:
       includeAll: false
       includedProperties:
+        - disciplina
+        - assunto
+        - tipo
+        - fonte
         - description
         - tags
         - aliases

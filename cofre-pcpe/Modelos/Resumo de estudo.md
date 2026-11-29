@@ -1,25 +1,12 @@
 ---
 title: "{{title}}"
-publish: true
-comments: true
-disciplina:
-assunto:
+disciplina: ""
+assunto: ""
+tipo: resumo
+fonte: ""
+criado_em: "{{date:YYYY-MM-DD}}"
 tags: []
+comments: true
 ---
 
-## Conceito
-
-## Quadro comparativo
-
-## Lei seca e jurisprudência
-
-## Pegadinhas de prova
-
-## Revisão ativa
-
-> [!question]- Escreva a pergunta aqui
-> Escreva a resposta aqui.
-
-## Questões comentadas
-
-## Conteúdos relacionados
+## Resumo
