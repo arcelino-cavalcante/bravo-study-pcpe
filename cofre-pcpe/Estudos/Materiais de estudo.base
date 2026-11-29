@@ -1,0 +1,40 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - '!disciplina.isEmpty()'
+    - '!tipo.isEmpty()'
+properties:
+  file.name:
+    displayName: Material
+  note.disciplina:
+    displayName: Disciplina
+  note.assunto:
+    displayName: Assunto
+  note.tipo:
+    displayName: Tipo
+views:
+  - type: table
+    name: Todos os materiais
+    order:
+      - file.name
+      - disciplina
+      - assunto
+      - tipo
+  - type: table
+    name: Por disciplina
+    groupBy:
+      property: disciplina
+      direction: ASC
+    order:
+      - file.name
+      - assunto
+      - tipo
+  - type: table
+    name: Resumos
+    filters:
+      and:
+        - 'tipo == "resumo"'
+    order:
+      - file.name
+      - disciplina
+      - assunto
