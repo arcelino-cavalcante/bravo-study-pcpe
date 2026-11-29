@@ -1,7 +1,7 @@
 ---
 title: Direito Constitucional
 publish: true
-comments: true
+comments: false
 ---
 
 ## Assuntos
