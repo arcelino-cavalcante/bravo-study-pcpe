@@ -75,7 +75,7 @@ O Poder Derivado Reformador encontra barreiras intransponíveis estabelecidas pe
 
 --- 
 
-![[mapa-poder-constituinte.canvas]]
+![[mapa-poder-constituinte.canvas|600]]
 
 ## Conteúdos Relacionados
 
