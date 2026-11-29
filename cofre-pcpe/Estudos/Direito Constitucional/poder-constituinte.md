@@ -29,6 +29,7 @@ Abra o [[mapa-poder-constituinte.canvas|mapa de Poder Constituinte]] para revisa
 
 **Fontes** · [Constituição Federal e ADCT](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm) · [STF sobre o art. 25](https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=25&abrirBase=CF)
 
+
 ## Revisão ativa
 
 Tente responder de memória antes de abrir cada pergunta.
