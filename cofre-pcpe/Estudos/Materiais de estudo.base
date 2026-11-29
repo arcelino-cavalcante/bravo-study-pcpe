@@ -12,6 +12,8 @@ properties:
     displayName: Assunto
   note.tipo:
     displayName: Tipo
+  note.fonte:
+    displayName: Fonte
 views:
   - type: table
     name: Todos os materiais
@@ -38,3 +40,10 @@ views:
       - file.name
       - disciplina
       - assunto
+  - type: cards
+    name: Cartões
+    order:
+      - file.name
+      - disciplina
+      - assunto
+      - tipo
