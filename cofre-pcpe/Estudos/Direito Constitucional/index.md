@@ -4,10 +4,6 @@ publish: true
 comments: false
 ---
 
-## Assuntos
-
-![[Assuntos da disciplina.base]]
-
 ## Caderno de erros
 
 - [[Direito Constitucional/Caderno de erros/Registro|Abrir caderno de erros]]
@@ -22,7 +18,8 @@ Roteiro baseado no [item 22.2.3.1 do edital](https://cdn.cebraspe.org.br/concurs
 
 <p class="study-discipline-status" data-edital-count></p>
 
-- [ ] CF/88, princípios fundamentais e [[poder-constituinte|poder constituinte]]
+- [ ] Constituição Federal de 1988 e princípios fundamentais
+- [x] [[poder-constituinte|Poder constituinte]]
 - [ ] Eficácia e aplicabilidade das normas
 - [ ] Direitos e garantias fundamentais
 - [ ] Federação, entes e territórios

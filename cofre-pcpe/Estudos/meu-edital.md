@@ -3,16 +3,15 @@ title: Meu edital
 comments: false
 ---
 
-Acompanhe o roteiro por disciplina. As marcações são sincronizadas automaticamente entre as páginas individuais de cada matéria e salvas com segurança no seu navegador.
+Os tópicos marcados já têm material de estudo na biblioteca. O percentual é atualizado após a publicação das marcações feitas no Obsidian.
 
 [Edital consolidado do Cebraspe (PCPE 2026)](https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/519CF9F3EE34C628187EC74117A647546F1BAC48B20D818048E5D3DC90DF3515.html)
 
 <div class="study-progress" data-edital-total hidden>
 <div class="study-progress-header">
-<label for="edital-total-progress">Progresso geral no edital PCPE (Agente 2026)</label>
-<button type="button" class="study-reset-btn" data-edital-reset title="Reiniciar todas as marcações do navegador">Limpar marcações</button>
+<label for="edital-total-progress">Cobertura do edital PCPE · Agente 2026</label>
 </div>
-<progress id="edital-total-progress" value="0" max="81"></progress>
+<progress id="edital-total-progress" value="0" max="1"></progress>
 <output for="edital-total-progress"></output>
 </div>
 

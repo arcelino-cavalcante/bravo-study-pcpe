@@ -102,4 +102,3 @@ Tente responder mentalmente antes de abrir cada bloco expansível.
 - [[mapa-poder-constituinte.canvas|Mapa Mental Canvas: Poder Constituinte]]
 - [[catalogo|Catálogo de Materiais e Filtros por Disciplina]]
 - [[meu-edital|Acompanhamento do Meu Edital PCPE]]
-- [[revisao|Hub Central de Revisão e Prática]]

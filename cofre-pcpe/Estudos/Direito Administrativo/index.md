@@ -4,10 +4,6 @@ publish: true
 comments: true
 ---
 
-## Assuntos
-
-![[Assuntos da disciplina.base]]
-
 ## Caderno de erros
 
 - [[Direito Administrativo/Caderno de erros/Registro|Abrir caderno de erros]]

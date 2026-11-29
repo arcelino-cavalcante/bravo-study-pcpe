@@ -39,22 +39,6 @@
   color: var(--dark);
 }
 
-.study-reset-btn {
-  font-size: 0.8rem;
-  padding: 0.25rem 0.5rem;
-  background: transparent;
-  color: var(--gray);
-  border: 1px solid var(--lightgray);
-  border-radius: 4px;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.study-reset-btn:hover {
-  color: var(--dark);
-  background-color: var(--lightgray);
-}
-
 .study-progress progress {
   display: block;
   width: 100%;
@@ -275,8 +259,12 @@ details.study-flashcard summary.flashcard-front:hover {
 
 @media print {
   .study-quiz button,
-  .study-reset-btn,
   .flashcards-toolbar {
     display: none !important;
   }
+}
+
+/* A ação de captura é exclusiva do Obsidian. */
+a[href^="obsidian://quickadd?"] {
+  display: none !important;
 }

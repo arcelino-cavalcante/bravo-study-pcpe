@@ -14,6 +14,8 @@ tags:
   - cebraspe
 ---
 
+[＋ Adicionar questão](obsidian://quickadd?vault=cofre-pcpe&choice=Adicionar%20quest%C3%A3o%20ao%20caderno&value-caderno=Estudos%2FDireito%20Administrativo%2FCaderno%20de%20erros%2FRegistro.md)
+
 # Caderno de Erros · Direito Administrativo
 
 ---

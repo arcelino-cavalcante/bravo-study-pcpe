@@ -1,151 +1,46 @@
-function getPageSlug(): string {
-  const ogUrl = document.querySelector<HTMLMetaElement>('meta[property="og:url"]')?.content
-  if (ogUrl) {
-    try {
-      const url = new URL(ogUrl)
-      let p = url.pathname.replace(/^\/bravo-study-pcpe\/?/, "").replace(/^\/|\/$/g, "")
-      if (p && !p.endsWith("/index") && !p.includes(".")) {
-        p = `${p}/index`
-      }
-      return p
-    } catch {}
-  }
-  let path = window.location.pathname.replace(/^\/bravo-study-pcpe\/?/, "").replace(/^\/|\/$/g, "").replace(/\.html$/, "")
-  if (path && !path.endsWith("/index") && !path.includes(".")) {
-    path = `${path}/index`
-  }
-  return path
+function describeCoverage(tasks: NodeListOf<HTMLInputElement>) {
+  const total = tasks.length
+  const published = Array.from(tasks).filter((task) => task.checked).length
+  const percent = total ? Math.round((published / total) * 100) : 0
+  return { total, published, text: `${published} de ${total} tópicos com material publicado (${percent}%)` }
 }
 
 function initializeEdict() {
   const summary = document.querySelector<HTMLElement>("[data-edital-total]")
-  const editalSections = Array.from(document.querySelectorAll<HTMLElement>("[data-edital-slug]"))
-
-  // Caso 1: Página "Meu edital" consolidada
-  if (summary && editalSections.length > 0) {
-    if (summary.dataset.ready) return
-    const meter = summary.querySelector("progress")!
-    const output = summary.querySelector("output")!
-
-    const sections = editalSections.map((section) => {
-      const slug = section.dataset.editalSlug!
-      const tasks = Array.from(
-        section.querySelectorAll<HTMLInputElement>("input.checkbox-toggle, input.task-list-item-checkbox"),
-        (original, index) => {
-          const checkbox = original.cloneNode(true) as HTMLInputElement
-          checkbox.classList.remove("checkbox-toggle")
-          checkbox.removeAttribute("disabled")
-          const key = `${slug}-checkbox-${index}`
-          const label = original.parentElement?.textContent?.trim()
-          if (label) checkbox.setAttribute("aria-label", label)
-
-          try {
-            const saved = localStorage.getItem(key)
-            if (saved !== null) checkbox.checked = saved === "true"
-          } catch {}
-
-          checkbox.addEventListener("change", () => {
-            try {
-              localStorage.setItem(key, String(checkbox.checked))
-            } catch {}
-            updateProgress()
-          })
-          original.replaceWith(checkbox)
-          return checkbox
-        },
-      )
-      return { tasks, count: section.querySelector("[data-edital-count]") }
-    })
-
-    function updateProgress() {
-      let completed = 0
-      let total = 0
-      for (const { tasks, count } of sections) {
-        const checked = tasks.filter((task) => task.checked).length
-        if (count) {
-          count.textContent = `${checked} de ${tasks.length} tópicos concluídos (${tasks.length ? Math.round((checked / tasks.length) * 100) : 0}%)`
-        }
-        completed += checked
-        total += tasks.length
-      }
-      meter.max = total || 1
-      meter.value = completed
-      output.textContent = `${completed} de ${total} tópicos concluídos (${total ? Math.round((completed / total) * 100) : 0}%)`
-    }
-
-    const resetBtn = summary.querySelector<HTMLButtonElement>("[data-edital-reset]")
-    if (resetBtn && !resetBtn.dataset.ready) {
-      resetBtn.addEventListener("click", () => {
-        if (confirm("Deseja realmente limpar todas as marcações do edital?")) {
-          for (const section of editalSections) {
-            const slug = section.dataset.editalSlug!
-            const count = section.querySelectorAll("input[type='checkbox']").length
-            for (let i = 0; i < count; i++) {
-              try {
-                localStorage.removeItem(`${slug}-checkbox-${i}`)
-              } catch {}
-            }
-          }
-          for (const { tasks } of sections) {
-            for (const task of tasks) {
-              task.checked = false
-            }
-          }
-          updateProgress()
-        }
-      })
-      resetBtn.dataset.ready = "true"
-    }
-
-    summary.dataset.ready = "true"
+  if (summary) {
+    const tasks = document.querySelectorAll<HTMLInputElement>("[data-edital-slug] input[type=checkbox]")
+    const coverage = describeCoverage(tasks)
+    summary.querySelector("progress")!.max = coverage.total || 1
+    summary.querySelector("progress")!.value = coverage.published
+    summary.querySelector("output")!.textContent = coverage.text
     summary.hidden = false
-    updateProgress()
-    return
   }
 
-  // Caso 2: Páginas de matérias individuais
-  const currentSlug = getPageSlug()
-  if (!currentSlug) return
-
-  const taskInputs = Array.from(
-    document.querySelectorAll<HTMLInputElement>(".contains-task-list input.checkbox-toggle, .contains-task-list input.task-list-item-checkbox")
-  )
-  if (taskInputs.length === 0) return
-
-  const normalizedSlug = decodeURIComponent(currentSlug).toLowerCase()
-  const statusElement = document.querySelector<HTMLElement>("[data-discipline-count], [data-edital-count]")
-
-  const tasks = taskInputs.map((original, index) => {
-    const checkbox = original.cloneNode(true) as HTMLInputElement
-    checkbox.classList.remove("checkbox-toggle")
-    checkbox.removeAttribute("disabled")
-    const key = `${normalizedSlug}-checkbox-${index}`
-    const label = original.parentElement?.textContent?.trim()
-    if (label) checkbox.setAttribute("aria-label", label)
-
-    try {
-      const saved = localStorage.getItem(key)
-      if (saved !== null) checkbox.checked = saved === "true"
-    } catch {}
-
-    checkbox.addEventListener("change", () => {
-      try {
-        localStorage.setItem(key, String(checkbox.checked))
-      } catch {}
-      updateDisciplineProgress()
-    })
-    original.replaceWith(checkbox)
-    return checkbox
-  })
-
-  function updateDisciplineProgress() {
-    const checked = tasks.filter((t) => t.checked).length
-    if (statusElement) {
-      statusElement.textContent = `${checked} de ${tasks.length} tópicos concluídos (${tasks.length ? Math.round((checked / tasks.length) * 100) : 0}%)`
+  for (const status of document.querySelectorAll("[data-edital-count], [data-discipline-count]")) {
+    const list = status.nextElementSibling
+    if (list?.matches(".contains-task-list")) {
+      status.textContent = describeCoverage(list.querySelectorAll("input[type=checkbox]")).text
     }
   }
+}
 
-  updateDisciplineProgress()
+function translateStudyInterface() {
+  const labels = [
+    [".note-properties-title", "Properties", "Propriedades"],
+    [".backlinks h3", "Backlinks", "Links de referência"],
+  ]
+  for (const [selector, original, translated] of labels) {
+    for (const label of document.querySelectorAll(selector)) {
+      if (label.textContent?.trim() === original) label.textContent = translated
+    }
+  }
+  for (const button of document.querySelectorAll('[aria-label="Global Graph"]')) {
+    button.setAttribute("aria-label", "Gráfico global")
+  }
+  for (const label of document.querySelectorAll(".bases-view-meta")) {
+    const match = label.textContent?.match(/^Showing (\d+) of (\d+) entr(?:y|ies)$/)
+    if (match) label.textContent = `Exibindo ${match[1]} de ${match[2]} registros`
+  }
 }
 
 function initializeQuizzes() {
@@ -207,6 +102,7 @@ function initializeFlashcards() {
 
 function initializeStudyFeatures() {
   initializeEdict()
+  translateStudyInterface()
   initializeQuizzes()
   initializeFlashcards()
 }
