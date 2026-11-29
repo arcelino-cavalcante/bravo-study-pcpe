@@ -1,8 +1,8 @@
 filters:
   and:
-    - 'file.ext == "md"'
-    - 'file.folder == this.file.folder'
-    - 'file.name != this.file.name'
+    - file.ext == "md"
+    - file.folder == this.file.folder
+    - file.name != this.file.name
 properties:
   file.name:
     displayName: Nota
