@@ -1,0 +1,220 @@
+{
+  "nodes": [
+    {
+      "id": "b872a8abe7d079dc",
+      "type": "text",
+      "text": "Roteiro de estudos\n\nRoteiro baseado no [item 22.2.3.2 do edital](https://cdn.cebraspe.org.br/concursos/PC_PE_26/arquivos/519CF9F3EE34C628187EC74117A647546F1BAC48B20D818048E5D3DC90DF3515.html).\n\n<p class=\"study-discipline-status\" data-edital-count></p>",
+      "bcTextAlign": "left",
+      "styleAttributes": {
+        "textAlign": "left"
+      },
+      "bcAutoResize": true,
+      "x": 0,
+      "y": 320,
+      "width": 360,
+      "height": 116
+    },
+    {
+      "id": "e4247de3a663b21f",
+      "type": "text",
+      "text": "[ ] Windows, interface, arquivos e configurações",
+      "bcTextAlign": "center",
+      "styleAttributes": {
+        "textAlign": "center"
+      },
+      "bcAutoResize": true,
+      "x": 400,
+      "y": 0,
+      "width": 386,
+      "height": 44
+    },
+    {
+      "id": "02c2dee2cf7f01fd",
+      "type": "text",
+      "text": "[ ] Word, edição, formatação e organização de documentos",
+      "bcTextAlign": "left",
+      "styleAttributes": {
+        "textAlign": "left"
+      },
+      "bcAutoResize": true,
+      "x": 400,
+      "y": 120,
+      "width": 440,
+      "height": 68
+    },
+    {
+      "id": "eb85809b3cc204ea",
+      "type": "text",
+      "text": "[ ] Excel, fórmulas, referências, funções, edição e gráficos",
+      "bcTextAlign": "left",
+      "styleAttributes": {
+        "textAlign": "left"
+      },
+      "bcAutoResize": true,
+      "x": 400,
+      "y": 240,
+      "width": 440,
+      "height": 68
+    },
+    {
+      "id": "f553b3a5df6edce4",
+      "type": "text",
+      "text": "[ ] PowerPoint, slides, objetos, animações e integração",
+      "bcTextAlign": "center",
+      "styleAttributes": {
+        "textAlign": "center"
+      },
+      "bcAutoResize": true,
+      "x": 400,
+      "y": 380,
+      "width": 432,
+      "height": 44
+    },
+    {
+      "id": "f1c3a55597c3d5bc",
+      "type": "text",
+      "text": "[ ] Redes, internet, intranet, nuvem e web profunda",
+      "bcTextAlign": "center",
+      "styleAttributes": {
+        "textAlign": "center"
+      },
+      "bcAutoResize": true,
+      "x": 400,
+      "y": 500,
+      "width": 405,
+      "height": 44
+    },
+    {
+      "id": "3300cc3889995461",
+      "type": "text",
+      "text": "[ ] Correio eletrônico, navegação e pesquisa",
+      "bcTextAlign": "center",
+      "styleAttributes": {
+        "textAlign": "center"
+      },
+      "bcAutoResize": true,
+      "x": 400,
+      "y": 600,
+      "width": 355,
+      "height": 44
+    },
+    {
+      "id": "10c916d277ec9a2f",
+      "type": "text",
+      "text": "[ ] Segurança de acessos, programas maliciosos, antivírus e criptografia",
+      "bcTextAlign": "left",
+      "styleAttributes": {
+        "textAlign": "left"
+      },
+      "bcAutoResize": true,
+      "x": 400,
+      "y": 720,
+      "width": 440,
+      "height": 68
+    },
+    {
+      "id": "22aa93b22c7be28c",
+      "type": "text",
+      "text": "[ ] Backup e armazenamento remoto",
+      "bcTextAlign": "center",
+      "styleAttributes": {
+        "textAlign": "center"
+      },
+      "bcAutoResize": true,
+      "x": 400,
+      "y": 860,
+      "width": 301,
+      "height": 44
+    },
+    {
+      "id": "b8a3fd018451b7ae",
+      "type": "text",
+      "text": "Resumos",
+      "bcTextAlign": "center",
+      "styleAttributes": {
+        "textAlign": "center"
+      },
+      "bcAutoResize": true,
+      "x": 0,
+      "y": 1200,
+      "width": 103,
+      "height": 44
+    }
+  ],
+  "edges": [
+    {
+      "id": "67f412ef9ac41078",
+      "styleAttributes": {},
+      "fromNode": "b872a8abe7d079dc",
+      "fromSide": "right",
+      "toNode": "e4247de3a663b21f",
+      "toSide": "left"
+    },
+    {
+      "id": "1354d0cfdeeffa46",
+      "styleAttributes": {},
+      "fromNode": "b872a8abe7d079dc",
+      "fromSide": "right",
+      "toNode": "02c2dee2cf7f01fd",
+      "toSide": "left"
+    },
+    {
+      "id": "b0f0a52da3142e85",
+      "styleAttributes": {},
+      "fromNode": "b872a8abe7d079dc",
+      "fromSide": "right",
+      "toNode": "eb85809b3cc204ea",
+      "toSide": "left"
+    },
+    {
+      "id": "39fa75d3dd25d0f5",
+      "styleAttributes": {},
+      "fromNode": "b872a8abe7d079dc",
+      "fromSide": "right",
+      "toNode": "f553b3a5df6edce4",
+      "toSide": "left"
+    },
+    {
+      "id": "6fef79a9f1ac2344",
+      "styleAttributes": {},
+      "fromNode": "b872a8abe7d079dc",
+      "fromSide": "right",
+      "toNode": "f1c3a55597c3d5bc",
+      "toSide": "left"
+    },
+    {
+      "id": "0de40a0a010c5c5b",
+      "styleAttributes": {},
+      "fromNode": "b872a8abe7d079dc",
+      "fromSide": "right",
+      "toNode": "3300cc3889995461",
+      "toSide": "left"
+    },
+    {
+      "id": "7992d00f34faec4a",
+      "styleAttributes": {},
+      "fromNode": "b872a8abe7d079dc",
+      "fromSide": "right",
+      "toNode": "10c916d277ec9a2f",
+      "toSide": "left"
+    },
+    {
+      "id": "29cbe3fa2d9979ab",
+      "styleAttributes": {},
+      "fromNode": "b872a8abe7d079dc",
+      "fromSide": "right",
+      "toNode": "22aa93b22c7be28c",
+      "toSide": "left"
+    }
+  ],
+  "metadata": {
+    "version": "1.0-1.0",
+    "frontmatter": {}
+  },
+  "x-opc": {
+    "mapLayouts": {
+      "b872a8abe7d079dc": "right"
+    },
+    "v": 1
+  }
+}
