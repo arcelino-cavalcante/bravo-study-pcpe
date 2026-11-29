@@ -9,4 +9,3 @@ tags: []
 comments: true
 ---
 
-## Resumo

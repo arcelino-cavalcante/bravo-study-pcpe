@@ -183,9 +183,32 @@ function initializeQuizzes() {
   }
 }
 
+function initializeFlashcards() {
+  const expandAllBtn = document.querySelector<HTMLButtonElement>("[data-flashcards-expand]")
+  const collapseAllBtn = document.querySelector<HTMLButtonElement>("[data-flashcards-collapse]")
+  if (!expandAllBtn && !collapseAllBtn) return
+
+  const cards = Array.from(document.querySelectorAll<HTMLDetailsElement>("details.study-flashcard, details.callout[data-callout='question']"))
+
+  if (expandAllBtn && !expandAllBtn.dataset.ready) {
+    expandAllBtn.addEventListener("click", () => {
+      for (const card of cards) card.open = true
+    })
+    expandAllBtn.dataset.ready = "true"
+  }
+
+  if (collapseAllBtn && !collapseAllBtn.dataset.ready) {
+    collapseAllBtn.addEventListener("click", () => {
+      for (const card of cards) card.open = false
+    })
+    collapseAllBtn.dataset.ready = "true"
+  }
+}
+
 function initializeStudyFeatures() {
   initializeEdict()
   initializeQuizzes()
+  initializeFlashcards()
 }
 
 document.addEventListener("nav", initializeStudyFeatures)
