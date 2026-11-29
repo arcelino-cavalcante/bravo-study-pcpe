@@ -16,39 +16,6 @@
   }
 }
 
-/* Barra de Navegação de Estudos */
-.study-navigation {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 0.75rem;
-  padding-block: 0.75rem;
-  margin-bottom: 0.5rem;
-  border-bottom: 1px solid var(--lightgray);
-}
-
-.study-navigation a {
-  padding: 0.35rem 0.75rem;
-  font-size: 0.95rem;
-  font-weight: 500;
-  color: var(--darkgray);
-  border-radius: 6px;
-  text-decoration: none;
-  transition: all 0.15s ease-in-out;
-}
-
-.study-navigation a:hover {
-  color: var(--dark);
-  background-color: var(--lightgray);
-}
-
-.study-navigation a[aria-current="page"] {
-  color: var(--secondary);
-  background-color: var(--highlight);
-  font-weight: 600;
-  text-decoration: none;
-}
-
 /* Painel de Progresso do Edital */
 .study-progress {
   margin-block: 1.5rem;
@@ -307,7 +274,6 @@ details.study-flashcard summary.flashcard-front:hover {
 }
 
 @media print {
-  .study-navigation,
   .study-quiz button,
   .study-reset-btn,
   .flashcards-toolbar {
