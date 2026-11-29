@@ -31,5 +31,7 @@ Utilize este espaço para testar sua retenção sem consultar o material antes d
 
 ## Ferramentas de Apoio
 
+- 🃏 [[flashcards|Flashcards]]: Banco de cartas expansíveis com toque para revisão rápida por disciplina.
+- 🎯 [[caderno-de-erros|Caderno de erros]]: Questões erradas comentadas com os pontos cegos e regras definitivas.
 - 📊 [[meu-edital|Meu edital]]: Monitore o percentual de cobertura dos 81 tópicos do edital da PCPE.
 - 🗂️ [[catalogo|Catálogo de estudos]]: Filtre resumos, esquemas e materiais por disciplina e tema.
