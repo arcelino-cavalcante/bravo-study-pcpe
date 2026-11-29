@@ -3,7 +3,7 @@
     {
       "id": "resumo",
       "type": "file",
-      "file": "Direito Constitucional/poder-constituinte.md",
+      "file": "Estudos/Direito Constitucional/poder-constituinte.md",
       "x": 0,
       "y": 60,
       "width": 380,
@@ -26,7 +26,7 @@
       "x": 480,
       "y": 40,
       "width": 380,
-      "height": 180,
+      "height": 210,
       "color": "5"
     },
     {
@@ -46,7 +46,7 @@
       "x": 480,
       "y": 280,
       "width": 380,
-      "height": 170,
+      "height": 180,
       "color": "5"
     },
     {
@@ -117,5 +117,6 @@
   "metadata": {
     "version": "1.0-1.0",
     "frontmatter": {}
-  }
+  },
+  "bcTheme": "default"
 }

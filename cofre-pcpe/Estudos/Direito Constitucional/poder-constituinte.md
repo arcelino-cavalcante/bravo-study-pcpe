@@ -73,28 +73,8 @@ O Poder Derivado Reformador encontra barreiras intransponíveis estabelecidas pe
 
 **Fontes oficiais:** [Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm) · [ADCT](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#adct) · [Jurisprudência do STF sobre Cláusulas Pétreas](https://portal.stf.jus.br/)
 
----
+--- 
 
-## Revisão Ativa
-
-Tente responder mentalmente antes de abrir cada bloco expansível.
-
-> [!question]- Qual a diferença fundamental entre titularidade e exercício do poder constituinte?
-> A titularidade pertence exclusivamente ao **povo** (princípio da soberania popular). O exercício é delegado aos **representantes** democraticamente eleitos que compõem o órgão constituinte.
-
-> [!question]- Quais são as características do Poder Constituinte Originário segundo a doutrina clássica de Sieyès?
-> Inicial, autônomo, incondicionado, juridicamente ilimitado e permanente.
-
-> [!question]- O que caracteriza o fenômeno da mutação constitucional (poder constituinte difuso)?
-> É o processo informal de alteração do conteúdo e do sentido hermenêutico da norma constitucional, adaptando-a à realidade fática sem modificar a redação literal do texto.
-
-> [!question]- O Presidente da República possui prerrogativa de vetar uma Proposta de Emenda à Constituição aprovada pelo Congresso?
-> **Não.** As emendas constitucionais são promulgadas pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem, não existindo sanção nem veto presidencial.
-
-> [!question]- Certo ou errado? O voto obrigatório é considerado cláusula pétrea explícita na Constituição de 1988.
-> **Errado.** A cláusula pétrea (art. 60, § 4º, II) resguarda apenas o voto direto, secreto, universal e periódico. A obrigatoriedade pode ser alterada por emenda constitucional para tornar o voto facultativo.
-
----
 
 ## Conteúdos Relacionados
 
