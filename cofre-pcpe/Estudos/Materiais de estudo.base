@@ -1,8 +1,8 @@
 filters:
   and:
-    - 'file.ext == "md"'
-    - '!disciplina.isEmpty()'
-    - '!tipo.isEmpty()'
+    - file.ext == "md"
+    - "!disciplina.isEmpty()"
+    - "!tipo.isEmpty()"
 properties:
   file.name:
     displayName: Material
@@ -35,7 +35,7 @@ views:
     name: Resumos
     filters:
       and:
-        - 'tipo == "resumo"'
+        - tipo == "resumo"
     order:
       - file.name
       - disciplina
