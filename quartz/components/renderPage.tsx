@@ -198,6 +198,12 @@ export function renderTranscludes(
 
       visited.add(transcludeTarget)
 
+      // The rebasing utility steps up from a file URL. Preserve a file segment
+      // when the transclusion comes from a folder index.
+      const transcludeLinkBase = transcludeTarget.endsWith("/index") || transcludeTarget === "index"
+        ? (`${transcludeTarget}.source` as FullSlug)
+        : transcludeTarget
+
       let page = componentData.allFiles.find((f) => f.slug === transcludeTarget)
       if (!page) {
         const dotIdx = transcludeTarget.lastIndexOf(".")
@@ -228,7 +234,7 @@ export function renderTranscludes(
           }
 
           el.children = [
-            normalizeHastElement(blockNode, slug, transcludeTarget),
+            normalizeHastElement(blockNode, slug, transcludeLinkBase),
             {
               type: "element",
               tagName: "a",
@@ -270,7 +276,7 @@ export function renderTranscludes(
 
         el.children = [
           ...sliceWithFootnotes(page.htmlAst.children as ElementContent[], startIdx, endIdx).map(
-            (c) => normalizeHastElement(c as Element, slug, transcludeTarget),
+            (c) => normalizeHastElement(c as Element, slug, transcludeLinkBase),
           ),
           {
             type: "element",
@@ -303,7 +309,7 @@ export function renderTranscludes(
             ],
           },
           ...(page.htmlAst.children as ElementContent[]).map((c) =>
-            normalizeHastElement(c as Element, slug, transcludeTarget),
+            normalizeHastElement(c as Element, slug, transcludeLinkBase),
           ),
           {
             type: "element",
