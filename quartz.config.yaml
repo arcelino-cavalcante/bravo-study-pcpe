@@ -96,9 +96,9 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-themes/core"
-    enabled: false
+    enabled: true
     options:
-      theme: tokyo-night
+      theme: primary
       mode: both
   - source: "@quartz-community/explicit-publish"
     enabled: false
