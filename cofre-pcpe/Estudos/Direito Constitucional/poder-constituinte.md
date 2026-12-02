@@ -14,6 +14,7 @@ tags:
 
 ## Conceito e Titularidade
 
+
 O **Poder Constituinte** é a manifestação soberana da vontade política de um povo, capaz de criar uma nova Constituição ou modificar e complementar uma ordem constitucional preexistente.
 
 - **Titularidade:** Pertence ao **povo** (*"Todo o poder emana do povo...", art. 1º, parágrafo único, CF/88*).
