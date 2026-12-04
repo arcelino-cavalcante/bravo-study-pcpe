@@ -268,3 +268,30 @@ details.study-flashcard summary.flashcard-front:hover {
 a[href^="obsidian://quickadd?"] {
   display: none !important;
 }
+
+.blog-feed {
+  margin-block: 1.75rem 2rem;
+}
+
+.blog-feed ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.blog-feed li {
+  border-top: 1px solid var(--lightgray);
+  padding-block: 0.9rem;
+}
+
+.blog-feed h3, .blog-feed p {
+  margin-block: 0.25rem;
+}
+
+.blog-feed-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 0.85rem;
+  font-size: 0.9rem;
+  color: var(--darkgray);
+}

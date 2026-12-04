@@ -5,6 +5,8 @@ comments: true
 disciplina: Direito Constitucional
 assunto: Teoria da Constituição
 tipo: resumo
+created: 2026-11-29T15:19:30-03:00
+description: Compare as modalidades do poder constituinte e revise os limites à reforma da Constituição.
 fonte: "[Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm)"
 tags:
   - constitucional

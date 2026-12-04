@@ -12,15 +12,17 @@ Consulte o [[meu-edital|Meu edital]] para ver a cobertura do conteúdo ou acesse
 
 Em cada resumo, use a seção de comentários para compartilhar dúvidas e correções.
 
-## Noções de Direito
+## Biblioteca por matéria
+
+### Noções de Direito
 
 - [[Legislação Estadual/index|Legislação Estadual]]
-- [[Direito Constitucional/index|Direito Constitucional]]
-- [[Direito Administrativo/index|Direito Administrativo]]
+- [Direito Constitucional](https://arcelino-cavalcante.github.io/bravo-study-pcpe/direito-constitucional/)
+- [Direito Administrativo](https://arcelino-cavalcante.github.io/bravo-study-pcpe/direito-administrativo/)
 - [[Direito Penal/index|Direito Penal]]
 - [[Direito Processual Penal/index|Direito Processual Penal]]
 
-## Conhecimentos específicos
+### Conhecimentos específicos
 
 - [[Língua Portuguesa/index|Língua Portuguesa]]
 - [[Informática/index|Informática]]
@@ -28,7 +30,7 @@ Em cada resumo, use a seção de comentários para compartilhar dúvidas e corre
 - [[Contabilidade Geral/index|Contabilidade Geral]]
 - [[Estatística/index|Estatística]]
 
-## Prova discursiva
+### Prova discursiva
 
 - [[Atualidades/index|Atualidades]]
 

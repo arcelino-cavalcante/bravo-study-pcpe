@@ -5,6 +5,8 @@ comments: true
 disciplina: Direito Constitucional
 assunto: Princípios Fundamentais (Arts. 1º ao 4º da CF/88)
 tipo: resumo
+created: 2026-11-29T21:50:05-03:00
+description: Revise os fundamentos, objetivos e princípios da Constituição Federal nos arts. 1º a 4º.
 fonte: "[Constituição Federal de 1988](https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm)"
 tags:
   - constitucional
