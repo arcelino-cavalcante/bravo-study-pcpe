@@ -1,4 +1,4 @@
-name: Publicar biblioteca no GitHub Pages
+name: Publicar Bravo Study no GitHub Pages
 on:
   push:
     branches: [main]
@@ -25,9 +25,17 @@ jobs:
         with:
           node-version: 24
           cache: npm
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.25.0
       - uses: actions/configure-pages@v5
       - run: npm ci
       - run: npm run build:pcpe
+      - run: pnpm --dir blog install --frozen-lockfile
+      - run: npm --prefix blog run build
+        env:
+          ASTRO_TELEMETRY_DISABLED: "1"
+      - run: node blog/scripts/merge-pages.mjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

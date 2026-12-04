@@ -1,0 +1,76 @@
+filters:
+  and:
+    - file.ext == "md"
+formulas:
+  Slug: |
+    (
+      if(file.folder == "posts", "/posts/" + file.name.replace(".md", ""), 
+        if(file.folder == "projects", "/projects/" + file.name.replace(".md", ""), 
+          if(file.folder == "docs", "/docs/" + file.name.replace(".md", ""), 
+            ("/" + file.folder + "/" + file.name.replace(".md", "")).replace("/pages/index", "/").replace("/pages/", "/").replace("/special/index", "/").replace("/special/", "/").replace("/home", "/").replace("/index", "")
+          )
+        )
+      ) + "/"
+    ).replace("//", "/")
+  Content Folder: |-
+    if(file.name == "index",
+      if(file.folder != "",
+        if(file.folder.replace("/" + file.folder.replace(/.*\//, ""), "") != "",
+          file.folder.replace("/" + file.folder.replace(/.*\//, ""), ""),
+          file.folder
+        ),
+        "root"
+      ),
+      if(file.folder != "",
+        file.folder,
+        "root"
+      )
+    )
+properties:
+  note.title:
+    displayName: Título
+  note.date:
+    displayName: Data
+  note.pubDate:
+    displayName: Data
+  formula.Slug:
+    displayName: Endereço
+  note.draft:
+    displayName: Rascunho
+views:
+  - type: cms
+    name: Publicações
+    filters:
+      and:
+        - file.folder.startsWith("posts")
+    sort:
+      - property: date
+        direction: DESC
+    imageProperty: note.image
+    fallbackToEmbeds: if-empty
+    propertyDisplay1: formula.Slug
+    showTextPreview: true
+    imageFormat: cover
+    showDate: true
+    showDraftStatus: true
+    propertyLabels: above
+    titleProperty: note.title
+    dateProperty: note.date
+    draftStatusProperty: note.draft
+    descriptionProperty: note.description
+    propertyLayout12SideBySide: false
+    propertyLayout34SideBySide: false
+    showTags: true
+    tagsProperty: note.tags
+    customizeNewButton: true
+    newNoteLocation: posts
+    cardSize: 250
+    imageAspectRatio: 0.55
+    maxTagsToShow: 2
+    dateIncludeTime: false
+    fallbackToContent: true
+    draftStatusReverse: false
+    scheduledDateProperty: note.date
+    showScheduledBadge: true
+    richContentPreview: false
+    descriptionMaxLines: 5

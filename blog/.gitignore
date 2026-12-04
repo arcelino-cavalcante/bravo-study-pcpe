@@ -1,0 +1,6 @@
+.astro/
+dist/
+public/
+src/content/Privado/
+src/content/.trash/
+src/content/posts/attachments/.cache/
